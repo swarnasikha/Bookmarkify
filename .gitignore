@@ -33,5 +33,6 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
-next-env.d.ts
+agent-interaction-log.jsonl
+agent-interaction-log.md
 .env.local
