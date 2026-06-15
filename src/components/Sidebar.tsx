@@ -1,11 +1,11 @@
-"use client";
+﻿"use client";
 
 import React, { useTransition } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Profile } from "@/lib/types";
 import { logout } from "@/lib/actions/auth";
-import { Bookmark, LayoutDashboard, Globe, LogOut, Menu, Library } from "lucide-react";
+import { LayoutDashboard, Globe, LogOut, Menu, Library } from "lucide-react";
 import Avatar from "./Avatar";
 import { Button } from "./ui/button";
 import { useToast } from "./ui/toast";
@@ -43,7 +43,7 @@ export default function Sidebar({ user, isOpen, setIsOpen }: SidebarProps) {
 
   const navLinks = [
     { name: "My Bookmarks", href: "/dashboard", icon: LayoutDashboard },
-    { name: "Public Profile ↗", href: `/@${user?.handle}`, icon: Globe },
+    { name: "Public Profile â†—", href: `/@${user?.handle}`, icon: Globe },
   ];
 
   return (

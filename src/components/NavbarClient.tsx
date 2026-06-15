@@ -1,9 +1,9 @@
-"use client";
+﻿"use client";
 
 import React, { useTransition } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Bookmark, LayoutDashboard, Globe, LogOut, Sun, Moon, Library } from "lucide-react";
+import { LayoutDashboard, Globe, LogOut, Sun, Moon, Library } from "lucide-react";
 import { Button } from "./ui/button";
 import Avatar from "./Avatar";
 import { Profile } from "@/lib/types";

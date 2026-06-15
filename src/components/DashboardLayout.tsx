@@ -1,9 +1,9 @@
-"use client";
+﻿"use client";
 
 import React, { useState } from "react";
 import Sidebar from "./Sidebar";
 import { Profile } from "@/lib/types";
-import { Bookmark, Menu, Library } from "lucide-react";
+import { Menu, Library } from "lucide-react";
 import { Button } from "./ui/button";
 
 interface DashboardLayoutProps {

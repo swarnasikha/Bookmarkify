@@ -1,9 +1,9 @@
-import React from "react";
+﻿import React from "react";
 import Link from "next/link";
 import { getPublicBookmarksForHandle } from "@/lib/actions/bookmarks";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Globe, UserMinus, ArrowLeft, ExternalLink, Link2, Share2, Bookmark } from "lucide-react";
+import { Globe, UserMinus, ArrowLeft, ExternalLink, Link2, Share2 } from "lucide-react";
 import Avatar from "@/components/Avatar";
 
 export const dynamic = "force-dynamic";

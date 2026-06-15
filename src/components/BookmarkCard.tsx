@@ -1,14 +1,11 @@
-"use client";
+﻿"use client";
 
 import React, { useState, useTransition } from "react";
 import { Bookmark } from "@/lib/types";
-import { updateBookmark, deleteBookmark } from "@/lib/actions/bookmarks";
-import { Badge } from "./ui/badge";
+import { deleteBookmark } from "@/lib/actions/bookmarks";
 import { Button } from "./ui/button";
-import { Input } from "./ui/input";
 import { useToast } from "./ui/toast";
-import { Edit2, Trash2, Globe, Shield, ExternalLink, Link2, Calendar, X } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { Edit2, Trash2, Globe, Shield, ExternalLink, Link2 } from "lucide-react";
 
 interface BookmarkCardProps {
   bookmark: Bookmark;
@@ -39,12 +36,6 @@ export default function BookmarkCard({ bookmark, onEdit }: BookmarkCardProps) {
       }
     });
   };
-
-  const formattedDate = new Date(bookmark.created_at).toLocaleDateString("en-US", {
-    month: "short",
-    day: "numeric",
-    year: "numeric",
-  });
 
   return (
     <div className="group relative border border-[var(--border)] rounded-xl bg-[var(--surface)] p-5 hover:border-[var(--primary)]/50 transition-all duration-300 hover:scale-[1.01] hover:shadow-lg hover:shadow-[var(--primary)]/5">
